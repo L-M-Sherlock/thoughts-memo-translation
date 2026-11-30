@@ -1,4 +1,4 @@
-＃优化的意义
+# 优化的意义
 
 原文：[Mini Blog Post 9: What it means to optimise — Neel Nanda](https://www.neelnanda.io/blog/mini-blog-post-9-what-it-means-to-optimise)
 
